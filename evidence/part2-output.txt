@@ -1,0 +1,4 @@
+urls = [
+  "http://localhost:8532",
+  "http://localhost:8533",
+]
