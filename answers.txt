@@ -1,0 +1,11 @@
+Q1: We told docker to delete the container but since teraform's config wasn't changed, when terrform was run again it noticed that there was missing docker container and planned to create it again.
+
+Q2:
+Terraform's terraform.tfstate should not be commited to github as it contains sensitive credentials in plain text.
+
+Q3:
+Terraform baiscally creates and manages the infastructure like creating docker containers or making virtual machiens whereas anisble is used to configure the infastructure like installing software, creating users and changing configuration.
+
+
+Q4:
+A shared responibility model the cloud provider needs to secure the physical machines which includes servers and networking infastructure. You have to secure the virtual machines, its operating system, firewall rules, passwords, disable root login, etc.
